@@ -9,7 +9,7 @@ Senior software engineer building web applications end to end: frontend in React
 - **[Clothing Store](https://github.com/ahmedhanyyashar/clothing-store):** e-commerce with accounts, Stripe checkout and an admin area for products and orders. Layered tests, infrastructure as code on AWS and automated delivery. *Next.js, TypeScript, Prisma, PostgreSQL, Stripe, Pulumi.*
 - **[Flowboard](https://github.com/ahmedhanyyashar/kanban):** real-time collaborative kanban with role-based teams and AI task planning. *React, NestJS, PostgreSQL, Prisma, Turborepo.*
 - **[AI Agent Platform](https://github.com/ahmedhanyyashar/ai-agent-platform):** describe a chore and an agent drafts, runs and reports it, acting only through a permissioned gateway, with approvals, schedules and an audit trail. *Next.js, TypeScript, PostgreSQL, Drizzle.*
-- **[Shipping Calculator](https://github.com/ahmedhanyyashar/shipping-calculator):** React front end for comparing courier rates.
+- **[Shipping Calculator](https://github.com/ahmedhanyyashar/shipping-calculator):** merchants compare rates across couriers; parallel fetching, retries with backoff, partial-failure handling, multi-step validated forms. *React 19, TypeScript, React Hook Form, Zod, MUI.*
 
 ## What I build
 
